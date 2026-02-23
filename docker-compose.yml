@@ -1,0 +1,11 @@
+services:
+  mailbox:
+    build: .
+    container_name: mailbox-service
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - MAILBOX_DIR=/mailbox
+      - MAILBOX_SECRET=${MAILBOX_SECRET:-changeme}
+    volumes:
+      - /root/mailbox:/mailbox

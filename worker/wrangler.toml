@@ -1,0 +1,7 @@
+name = "mailbox-worker"
+main = "worker.js"
+compatibility_date = "2024-09-01"
+
+[vars]
+WEBHOOK_URL = "https://maltemeng.com/mail/incoming"
+# Set MAILBOX_SECRET via `wrangler secret put MAILBOX_SECRET`
